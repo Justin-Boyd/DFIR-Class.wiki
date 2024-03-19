@@ -185,10 +185,104 @@
 
 # DFIR Use Case
 
+## DF Scenario: Data Leak
 
+![DF Scenario: Data Leak](https://github.com/Justin-Boyd/DFIR-Class/blob/main/Images/DF%20Scenario%20Data%20Leak.png)
+
+* DF can be used to prove data leak events.
+* File carving can be used to identify if files existed on media devices even after deletion.
+* Hashing can be used to verify file identification.
+
+## PhotoRec
+
+![PhotoRec](https://github.com/Justin-Boyd/DFIR-Class/blob/main/Images/PhotoRec.png)
+
+* Files deleted from a drive are not necessarily destroyed.
+* They can often be recovered using special software.
+* Tools like PhotoRec can parse drive images without accessing the file system.
+
+## Metadata and EXIF
+
+![Metadata and EXIF](https://github.com/Justin-Boyd/DFIR-Class/blob/main/Images/Metadata%20and%20EXIF.png)
+
+* Files contain metadata hidden from the user.
+* Metadata can include information regarding camera model and location.
+* Tools like ExifTool can read this data and help the investigation.
+
+## What Is EXIF?
+
+* Includes GPS coordinates, camera models, and the exact time a photo was taken
+* Can be used as evidence when an investigator recovers photos
 
 # DFIR Environment
 
+## DF Distributions
 
+* Computer Aided INvestigative Environment (CAINE)
+  * Used mainly for acquisition and live forensics
+* REMnux
+  * Used mainly as a persistent forensics system for memory artifacts
+* FLARE VM
+  * Used mainly for malware analysis
+
+## FlareVM
+
+![FlareVM](https://github.com/Justin-Boyd/DFIR-Class/blob/main/Images/FlareVM.png)
+
+* Windows can be turned into a DF environment using the FlareVM script.
+* The script installs and configures many MA and RE tools.
+
+## SIFT Workstation
+
+![SIFT Workstation](https://github.com/Justin-Boyd/DFIR-Class/blob/main/Images/SIFT%20Workstation.png)
+
+* SIFT is a virtual Debian appliance dedicated to DF.
+* Developed by SANS, a leading cybersecurity training institution
+* Comes as a pre-packed OVA
+
+## CAINE Live
+
+![CAINE Live](https://github.com/Justin-Boyd/DFIR-Class/blob/main/Images/CAINE%20Live.png)
+
+* CAINE is a distribution that runs from a live USB.
+* Its main feature is the ability to run entirely from RAM.
+* It enables real-time forensic acquisition.
+
+## Benefits of Live USB
+
+* An essential part of any forensics toolkit
+* Used for data acquisition and live forensics
+
+## NirSoft Launcher
+
+![NirSoft Launcher](https://github.com/Justin-Boyd/DFIR-Class/blob/main/Images/NirSoft%20Launcher.png)
+
+* As with a live USB, most forensic distros include additional tools.
+* The tools can be executed without booting the distro.
+* NirSoft Launcher is an example of a unified interface for such tools.
 
 # DFIR Scenarios
+
+## DFIR for Social Engineering
+
+* In phishing, SE refers to investigating the message and attached links.
+* In real-world social engineering, the IR team can set up decoys.
+* Traces are usually emails, messages, and suspicious links.
+* The evidence is typically collected from employees.
+* DF for social engineering is followed by threat hunting to determine whether other employees were also affected.
+
+## DFIR for Web Server Defacing
+
+* Detect if and how the defacing occurred.
+* Restore the content of the original site from backup.
+* Intrusion Detection
+  * Detect the intrusion point.
+* Identifying Persistence
+  * Detect if any backdoors remain.
+
+## DFIR for Trojan Delivery
+
+*  Response depends on whether the trojan was already executed.
+* If executed, it focuses on containment and eradication.
+* Involves malware analysis
+* Reveals actions the trojan performed in the system
