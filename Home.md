@@ -1,0 +1,16 @@
+# Kahoots
+
+* DFIR Module 1-2 - [https://create.kahoot.it/creator/07bc5aa5-01fd-4a02-99dc-ff0ffc67508a](https://create.kahoot.it/creator/07bc5aa5-01fd-4a02-99dc-ff0ffc67508a)
+* IR Implementation - [https://create.kahoot.it/creator/07bc5aa5-01fd-4a02-99dc-ff0ffc67508a](https://create.kahoot.it/creator/07bc5aa5-01fd-4a02-99dc-ff0ffc67508a)
+* Data Acquisition - [https://create.kahoot.it/details/9cdeb7b9-33f1-45e1-abdb-38732cc4436d](https://create.kahoot.it/details/9cdeb7b9-33f1-45e1-abdb-38732cc4436d)
+* Windows Live Analysis - [https://create.kahoot.it/details/4d614aca-6e58-499b-97cd-c0f9d9ab270c](https://create.kahoot.it/details/4d614aca-6e58-499b-97cd-c0f9d9ab270c)
+* Windows Dead Analysis - [https://create.kahoot.it/creator/143f3378-05ae-4045-a0ef-0fdfbf84c52e](https://create.kahoot.it/creator/143f3378-05ae-4045-a0ef-0fdfbf84c52e)
+* Memory Analysis - [https://create.kahoot.it/creator/4b52598c-b3ec-42c5-b937-039ed9094c23](https://create.kahoot.it/creator/4b52598c-b3ec-42c5-b937-039ed9094c23)
+* Linux Analysis - [https://create.kahoot.it/details/483647d0-dccd-47d5-98fc-2b2d4330f744](https://create.kahoot.it/details/483647d0-dccd-47d5-98fc-2b2d4330f744)
+* Log Analysis & Timeline - [https://create.kahoot.it/creator/3d1b7d1c-64fc-49b3-a8e4-31f2cbfe5553](https://create.kahoot.it/creator/3d1b7d1c-64fc-49b3-a8e4-31f2cbfe5553)
+* Threat Hunting - [https://create.kahoot.it/creator/1feb7eca-f79a-4cdc-9b59-ec879f6ecc83](https://create.kahoot.it/creator/1feb7eca-f79a-4cdc-9b59-ec879f6ecc83)
+* Static Malware Analysis - [https://create.kahoot.it/creator/09c1bc89-5852-40f7-9e94-eb36a338e5f6](https://create.kahoot.it/creator/09c1bc89-5852-40f7-9e94-eb36a338e5f6)
+* Dynamic Malware Analysis - [https://create.kahoot.it/creator/7d1d2c1b-cef2-4167-ba3b-af2507fde5ab](https://create.kahoot.it/creator/7d1d2c1b-cef2-4167-ba3b-af2507fde5ab)
+* Network Forensics - [https://create.kahoot.it/creator/ed3fa770-df58-4cc2-ac28-27b4961a3bc3](https://create.kahoot.it/creator/ed3fa770-df58-4cc2-ac28-27b4961a3bc3)
+* Malware Defense - [https://create.kahoot.it/creator/66640968-f62c-4350-93c1-6bd0a0164366](https://create.kahoot.it/creator/66640968-f62c-4350-93c1-6bd0a0164366)
+* DFIR Exam Review - [https://create.kahoot.it/share/dfir-exam-review/229a3d3c-e61f-4c82-819b-4aa0b5b94d90](https://create.kahoot.it/share/dfir-exam-review/229a3d3c-e61f-4c82-819b-4aa0b5b94d90)
