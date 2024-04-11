@@ -6,6 +6,9 @@
 
 * Transfer the Extra Files cited in the resources section above to the Windows 10 VM and unzip them.
 
+[AnyDesk.zip](https://github.com/Justin-Boyd/DFIR-Class/files/14940068/AnyDesk.zip)
+[Autoruns.zip](https://github.com/Justin-Boyd/DFIR-Class/files/14940069/Autoruns.zip)
+
 ```
 Drag the provided files to the Desktop.
 Right-click the Autoruns compressed file and select Extract All.
