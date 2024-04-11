@@ -35,32 +35,52 @@ The extracted folder will pop up on the screen.
 
 ## Step 3
 
-* 
+* Extract the data from the raw drive image file
 
 ```
-
+Navigate to the testdisk-7.2-WIP directory and run the qphotorec_win file.
+In the User Account Control window, click Yes.
+The GUI version of PhotoRec will open.
+Choose the Add a raw disk image option in the media selection field.
+Choose the raw image located in the Desktop\Evidence folder.
+Make sure Whole: Extract files from whole partition is selected.
+Click Browse to set a destination for the extracted files.
+Select the Evidence folder located on the desktop, and click Select Folder.
+Make sure the configuration is correct and click Search.
+Wait for the process to end, and then open the destination folder to see the recovered images.
+Open the recup_dir.1 folder.
 ```
 
 ## Step 4
 
-* 
+* Compare the hash of the leaked file and the suspected files to verify they are the same.
 
 ```
-
+From the extracted hashmyfiles-x64 folder, run the HashMyFiles application.
+In the menu bar click File and select Add Files.
+Open the leaked file in the Evidence folder. 
+Add more files by clicking the File menu, and selecting Add Files.
+Navigate to the recup_dir.1 folder and load the files.
+Compare the hashes of the files and note that they are identical, which means they were not tampered with.
 ```
 
 ## Step 5
 
-* 
+* Try to find any data that can lead to the owner of the drive.
 
 ```
-
+Move the file from the extracted exiftool-11.81 folder to the Desktop\Evidence\recup_dir.1 folder that contains the recovered files.
+Change the name of the file to not include (-k). Then right-click the file, and select Rename.
+Click in the navigation field, type cmd, and press Enter to open a command prompt from within the folder.
+Run exiftool f0011328.jpg to display metadata info.
+Note that personal images in the recovered drive include metadata about the owner.
+Finding that data will reveal details about who created the file, its timestamp, and more.
 ```
 
 ## Step 6
 
-* 
+* Who is the owner of the drive?
 
 ```
-
+The owner is: Joe’s iPhone 
 ```
